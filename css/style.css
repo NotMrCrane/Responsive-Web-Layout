@@ -1,0 +1,173 @@
+/*
+Web layout Assignment
+Author: Kia Torabian
+Date: 2/2/2025
+*/
+.whole-image {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    left: 0;
+    top: 0;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    z-index: -1;
+}
+
+body {
+    width: 100vw;
+}
+
+#main-box {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#title-box {
+    display: flex;
+    flex-direction: column;
+    width: 20%;
+}
+
+#second-box {
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+}
+
+#first-row {
+    display: flex;
+    justify-content: space-evenly;
+    height: 40%;
+}
+
+#second-row {
+    justify-content: space-evenly;
+    display: flex;
+    height: 40%;
+}
+
+.element {
+    display: flex;
+    flex-direction: column;
+}
+
+img {
+    width: 100%;
+    height: 50%;
+}
+
+p {
+    font-family: 'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif;
+    font-size: 25px;
+    color: #D00000;
+}
+
+a {
+    color: aliceblue;
+}
+
+.element p {
+    text-align: center;
+}
+
+@media (max-width:1024px) {
+    #main-box {
+        flex-direction: column;
+
+    }
+
+    #second-box {
+        flex-direction: row;
+        height: 70%;
+        width: 100%;
+    }
+
+    #title-box {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        height: 20%;
+    }
+
+    .element {
+        height: 30%;
+        width: 100%;
+        align-items: center;
+    }
+
+    #first-row {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #second-row {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hidden-tablet {
+        display: none;
+    }
+
+    .text {
+        padding-top: 15%;
+        padding-left: 3%;
+    }
+
+    img {
+        width: 40%;
+    }
+
+    p {
+        color: #F4F7BE;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+
+}
+
+@media (max-width:480px) {
+
+    #main-box {
+        background-color: #0E1428;
+    }
+
+    .hidden-tablet {
+        display: flex;
+    }
+
+    .hidden-mobile {
+        display: none;
+    }
+
+    .element img {
+        align-self: flex-start;
+        padding-top: 3%;
+    }
+
+    #distance {
+        padding-top: 10%;
+    }
+
+    p {
+        padding-left: 10%;
+        color: #D95D39;
+        font-family: Impact, 'Arial Narrow Bold', sans-serif;
+
+    }
+
+    .element {
+        flex-direction: row;
+        padding-top: 7%;
+    }
+
+    #distance2 {
+        padding-top: 7%;
+    }
+
+    .whole-image {
+        display: none;
+    }
+}
